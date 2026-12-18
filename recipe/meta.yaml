@@ -3,7 +3,7 @@
 
 package:
   name: r-ggtext
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 76b23e91c7565b0a6e1ba5adeb3ab976b3f3ccc80886841417afbe80f9af1a9e
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
